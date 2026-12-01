@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ajith Kumar TP – Marketing & Business Development</title>
+<meta name="description" content="Marketing and business development professional with 10+ years across sales, media, communication and operations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Noto+Sans+Malayalam:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --ink:#16282a; --muted:#5b6b6c;
+  --line:#d9d5ca; --accent:#0f5257; --brass:#b8862b;
+  --serif:'Fraunces',Georgia,serif; --sans:'Inter','Noto Sans Malayalam',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#101b1c;--surface:#172526;--ink:#eef0ec;--muted:#9fb0b0;--line:#2a3c3d;--accent:#5fc0c4;--brass:#e0b158}
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--sans)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.5rem}
+header.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:.9rem;gap:1rem;flex-wrap:wrap}
+.logo{font:700 1.15rem var(--serif);text-decoration:none}
+.nav nav{display:flex;gap:1.4rem;font-size:.95rem;flex-wrap:wrap}
+.nav nav a{text-decoration:none;color:var(--muted)}
+.nav nav a:hover{color:var(--ink)}
+section{padding:4.5rem 0;border-bottom:1px solid var(--line)}
+h1,h2,h3{font-family:var(--serif);line-height:1.1;letter-spacing:-.01em}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:2rem}
+/* hero */
+.hero{padding:4.5rem 0 4rem}
+.hero-grid{display:grid;grid-template-columns:1.25fr minmax(240px,340px);gap:3rem;align-items:center}
+.hero h1{font-size:clamp(2.7rem,6.5vw,5.2rem);font-weight:700;max-width:12ch}
+.hero .role{margin-top:1.4rem;font-size:1.25rem;max-width:34ch;color:var(--muted)}
+.hero-photo{aspect-ratio:3/4;width:100%;border-radius:14px;border:1px solid var(--line);background:radial-gradient(circle at 50% 28%,rgba(184,134,43,.14),transparent 65%),linear-gradient(180deg,var(--surface) 0%,color-mix(in srgb,var(--accent) 10%,var(--surface)) 100%);padding:.9rem .9rem 0;overflow:hidden;box-shadow:0 18px 40px -28px rgba(15,82,87,.35)}
+.hero-photo img{width:100%;height:100%;object-fit:contain;object-position:bottom center;display:block}
+.btns{margin-top:2rem;display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:6px;text-decoration:none;font-weight:600;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--bg)}
+.btn:not(.primary){color:var(--accent)}
+.path{margin-top:3.5rem;display:flex;flex-wrap:wrap;gap:.5rem 0;align-items:center;font:500 .95rem var(--sans)}
+.path span{padding:.35rem .8rem;border:1px solid var(--line);background:var(--surface);border-radius:999px}
+.path i{width:1.2rem;height:2px;background:var(--brass)}
+.path-label{width:100%;color:var(--muted);font-size:.9rem;margin-bottom:.4rem}
+/* about */
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem}
+.about p{max-width:60ch}
+.facts{display:grid;gap:1rem;align-content:start}
+.fact{border-left:3px solid var(--brass);padding-left:1rem}
+.fact b{display:block;font:700 1.9rem var(--serif)}
+.fact span{color:var(--muted);font-size:.92rem}
+/* timeline */
+.job{display:grid;grid-template-columns:150px 1fr;gap:1.5rem;padding:1.6rem 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0}
+.job time{font-weight:600;color:var(--accent)}
+.job h3{font-size:1.35rem}
+.job .co{color:var(--muted);margin:.2rem 0 .8rem}
+.job ul{padding-left:1.1rem;max-width:68ch}
+.job li{margin-bottom:.35rem}
+/* skills */
+.skills{display:flex;flex-wrap:wrap;gap:.6rem}
+.skills span{background:var(--surface);border:1px solid var(--line);padding:.5rem .95rem;border-radius:6px;font-size:.95rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.list{list-style:none;padding:0}
+.list li{padding:.8rem 0;border-top:1px solid var(--line)}
+.list li:first-child{border-top:0}
+.list small{display:block;color:var(--muted)}
+/* hobbies & books */
+.book-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.6rem;margin-top:1.5rem}
+.book-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin:.9rem 0 1.2rem}
+.pill{display:inline-block;padding:.3rem .75rem;border-radius:999px;font-size:.85rem;font-weight:600;border:1px solid var(--line);background:var(--bg)}
+.pill.highlight{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.book-gallery{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:1.4rem}
+.book-gallery figure{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.book-gallery img{width:100%;height:auto;display:block}
+.book-gallery .portrait img{aspect-ratio:3/4;object-fit:cover}
+.book-gallery .cover{grid-column:1 / -1}
+.book-gallery .cover img{aspect-ratio:1024/723;object-fit:cover}
+.book-gallery figcaption{padding:.65rem .9rem;font-size:.88rem;color:var(--muted);border-top:1px solid var(--line)}
+.coming-soon{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.2rem}
+.coming-item{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--brass);border-radius:8px;padding:1rem 1.2rem}
+.coming-item small{display:block;color:var(--accent);font-weight:600;margin-bottom:.25rem;text-transform:uppercase;letter-spacing:.04em;font-size:.75rem}
+.coming-item strong{font-size:1.15rem}
+/* contact */
+.contact h2{max-width:16ch}
+.contact-links{display:grid;gap:.6rem;font-size:1.15rem}
+.contact-links a{text-decoration:none;border-bottom:2px solid var(--brass);width:fit-content}
+footer{padding:2rem 0;color:var(--muted);font-size:.9rem}
+@media (max-width:760px){
+  .hero-grid,.about,.two,.job,.book-gallery,.coming-soon{grid-template-columns:1fr}
+  .hero-photo{max-width:320px;margin:0 auto}
+  .job{gap:.4rem}
+  .nav nav{gap:1rem;font-size:.88rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">Ajith Kumar TP</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#hobbies">Hobbies &amp; Books</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <h1>Ajith Kumar TP</h1>
+          <p class="role">Sales and Marketing and business development professional, now General Manager at Maskan Builders &amp; TopTan Finistore.</p>
+          <div class="btns">
+            <a class="btn primary" href="#contact">Get in touch</a>
+            <a class="btn" href="#experience">See my experience</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="ajith-kumar.png" alt="Ajith Kumar TP" width="768" height="1024">
+        </figure>
+      </div>
+      <div class="path" aria-label="Career path">
+        <p class="path-label">Where I’ve worked</p>
+        <span>Hyundai</span><i></i><span>Tata Motors</span><i></i><span>Nesto &amp; GeePas, Bahrain</span><i></i><span>Yogakshemam Loans</span><i></i><span>Maskan &amp; TopTan</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <h2>About me</h2>
+        <p>I have more than ten years of experience across sales, marketing, media and communication, team coordination, quality operations, accounts and data management.</p>
+        <p style="margin-top:1rem">I coordinate marketing campaigns, support business growth, supervise teams and manage communication with both internal and external stakeholders. I prepare clear reports, keep operational data accurate and work toward targets in a practical way.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>10+</b><span>years of experience</span></div>
+        <div class="fact"><b>5</b><span>organisations in India and Bahrain</span></div>
+        <div class="fact"><b>2</b><span>employee awards</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+
+      <article class="job">
+        <time>2024 – Present</time>
+        <div>
+          <h3>General Manager</h3>
+          <p class="co">Maskan Builders &amp; TopTan Finistore</p>
+          <ul>
+            <li>Oversee overall business operations, sales, marketing and business development.</li>
+            <li>Coordinate teams and daily operations to meet business and revenue objectives.</li>
+            <li>Develop and run marketing strategies for construction, tiles and sanitary material business.</li>
+            <li>Manage customer relationships, sales performance, reporting and growth initiatives.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <time>2023 – 2024</time>
+        <div>
+          <h3>Marketing, Media and Communication Head</h3>
+          <p class="co">Yogakshemam Loans Ltd.</p>
+          <ul>
+            <li>Planned and coordinated marketing activities and promotional campaigns.</li>
+            <li>Managed media and communication with internal and external stakeholders.</li>
+            <li>Worked with media partners to support brand communication and promotions.</li>
+            <li>Kept brand messaging consistent and supported management with marketing reports.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <time>2020 – 2022</time>
+        <div>
+          <h3>Sales Supervisor &amp; Marketing Manager</h3>
+          <p class="co">Western International Group W.L.L, Bahrain (Nesto Hypermarkets, GeePas)</p>
+          <ul>
+            <li>Supervised the sales team and tracked performance against targets.</li>
+            <li>Coordinated marketing activities and supported promotional campaigns.</li>
+            <li>Prepared sales reports that supported management decisions.</li>
+            <li>Helped put sales and marketing strategies into practice to improve results.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <time>2018 – 2020</time>
+        <div>
+          <h3>Marketing Head</h3>
+          <p class="co">Tata Motors, Chennai</p>
+          <ul>
+            <li>Monitored staff work processes to maintain quality and accuracy.</li>
+            <li>Prepared work reports and coordinated with management and media teams.</li>
+            <li>Supported employee training and performance improvement.</li>
+            <li>Assisted with accounts-related documentation and reporting.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <time>2015 – 2017</time>
+        <div>
+          <h3>Marketing Executive</h3>
+          <p class="co">Hyundai Motors, Nilambur</p>
+          <ul>
+            <li>Supported marketing activities and day-to-day promotional coordination.</li>
+            <li>Maintained sales and marketing records and prepared operational reports.</li>
+            <li>Handled customer and internal communication on marketing activities.</li>
+            <li>Supported operations with accurate documentation, reporting and data management.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>Marketing &amp; Business Development</span><span>Sales &amp; Sales Team Supervision</span>
+        <span>Marketing Campaign Coordination</span><span>Media &amp; Communication</span>
+        <span>Team Coordination &amp; Staff Supervision</span><span>Digital Marketing</span>
+        <span>Client &amp; Stakeholder Communication</span><span>Sales Reporting &amp; Data Management</span>
+        <span>MS Excel, Word &amp; PowerPoint</span><span>SAP / ERP Software</span>
+        <span>Accounts &amp; Documentation</span><span>Quality Monitoring &amp; Process Coordination</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="recognition">
+    <div class="wrap two">
+      <div>
+        <h2>Awards</h2>
+        <ul class="list">
+          <li>Best Employee of the Year<small>Western International Group, 2021</small></li>
+          <li>Best Managerial Level Staff<small>Yogakshemam Loans Ltd., 2023</small></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Education &amp; languages</h2>
+        <ul class="list">
+          <li>Bachelor of Commerce (not completed)<small>Calicut University, 2014</small></li>
+          <li>Higher Secondary Education<small>Government of Kerala, 2013</small></li>
+          <li>S.S.L.C<small>Government of Kerala, 2011</small></li>
+          <li>Languages<small>English, Malayalam, Hindi, Tamil</small></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="hobbies">
+    <div class="wrap">
+      <h2>Hobbies &amp; Extracurricular Activities</h2>
+      <p style="max-width:65ch;color:var(--muted)">Alongside my work in sales, marketing and business operations, I write Malayalam fiction and explore human stories through literature.</p>
+
+      <div class="book-card">
+        <h3>Upcoming Book — ചോര പോലെ ചുവന്ന പൂക്കൾ</h3>
+        <div class="book-meta">
+          <span class="pill highlight">Pre-Order Now</span>
+          <span class="pill">Malayalam Novel</span>
+          <span class="pill">K’ZERO Publication</span>
+          <span class="pill">₹160/-</span>
+          <span class="pill">ISBN 978-8-16-871376-5</span>
+        </div>
+        <p style="max-width:65ch">Published by K’ZERO Publication (Resonance Book Club). Copies can be pre-ordered via <a href="https://kzeropublication.com" target="_blank" rel="noopener">kzeropublication.com</a> or WhatsApp at <a href="https://wa.me/917025381020" target="_blank" rel="noopener">+91 702 538 1020</a>.</p>
+
+        <div class="book-gallery">
+          <figure class="portrait">
+            <img src="book-author.jpg" alt="Ajith Kumar Thoppil holding his book Chora Pole Chuvanna Pookkal" width="776" height="1024">
+            <figcaption>With my upcoming Malayalam novel, ചോര പോലെ ചുവന്ന പൂക്കൾ</figcaption>
+          </figure>
+          <figure class="portrait">
+            <img src="book-preorder.jpg" alt="Pre-order poster for Chora Pole Chuvanna Pookkal by Ajith Kumar Thoppil" width="768" height="1024">
+            <figcaption>Official pre-order announcement — K’ZERO Publication</figcaption>
+          </figure>
+          <figure class="cover">
+            <img src="book-cover.jpg" alt="Front, spine, and back cover of Chora Pole Chuvanna Pookkal" width="1024" height="723">
+            <figcaption>Full book cover &amp; back blurb — ചോര പോലെ ചുവന്ന പൂക്കൾ</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <h3 style="margin-top:2.5rem;font-size:1.35rem">Coming Soon Books</h3>
+      <div class="coming-soon">
+        <div class="coming-item">
+          <small>Coming Soon</small>
+          <strong>ഒരു ഗുൽമോഹർ കാലം</strong>
+        </div>
+        <div class="coming-item">
+          <small>Coming Soon</small>
+          <strong>നമ്മളിടം</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let’s talk about your business</h2>
+      <div class="contact-links">
+        <a href="mailto:ajithkumarthoppil782@gmail.com">ajithkumarthoppil782@gmail.com</a>
+        <a href="tel:+916238985264">+91 6238985264</a>
+        <a href="https://wa.me/916238985264">Message on WhatsApp</a>
+        <span>Malappuram, Kerala, India</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Ajith Kumar TP. Nationality: Indian. Passport available on request.</div>
+</footer>
+</body>
+</html>
